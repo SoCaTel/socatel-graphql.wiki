@@ -31,11 +31,11 @@ We have chosen the second way, because it allows to define the GraphQL schema in
 A basic schema using the SDL:
 
 `type Post {`
-   `identifier: ID!`
-   `description: String!`
-   `language: String!`
-   `numLikes: Int!`
-   `numReplies: Int!`
+    `identifier: ID!`
+    `description: String!`
+    `language: String!`
+    `numLikes: Int!`
+    `numReplies: Int!`
 `}`
 
 
