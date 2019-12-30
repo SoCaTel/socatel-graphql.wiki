@@ -438,10 +438,7 @@ To avoid names clashes between the different modules using the Elasticsearch ind
 * From the filebeat components, they are prefixed by filebeat_
 
 
-
-It is then possible to precisely customize each field in an index pattern by defining its kind, specifying if it is searchable, …
-
-And finally, the dashboard allows to view, organize and search inside each of the index created in Elasticsearch :
+It is then possible to precisely customize each field in an index pattern by defining its kind, specifying if it is searchable, …. The dashboard allows to view, organize and search inside each of the index created in Elasticsearch.
 
 
 ## Integration with the GraphQL API module
@@ -499,7 +496,7 @@ List<Service> services = result.getSourceAsObjectList(Service.class, false);
 return services.isEmpty() ? Optional.empty() : Optional.of(services.get(0));
 ```
 
-The automatic deserialization to Java objects is ensured by the Google’s GSON library and its annotation support :
+The automatic deserialization to Java objects is ensured by the [Google's GSON](https://github.com/google/gson) library and its annotation support :
 
 ```
 package com.ozwillo.socatelgraphql. domain;
