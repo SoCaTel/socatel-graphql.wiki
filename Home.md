@@ -296,14 +296,15 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 ```
 
 In summary :
-The health endpoint, which is called by the monitoring application, is authorized for everyone
-The GraphQL endpoints are only allowed for authenticated users
-CSRF is disabled as POST requests are made along the GraphQL endpoints by authenticated  users only
-Unit tests
-To guarantee the quality of the GraphQL module, some unit tests have been setup. They are based on the test support natively offered by the Spring Framework which itself makes use of (among other libraries and utilities) :
-The JUnit5 framework
-The Mockito library
-The Hamcrest assertion library
+* The health endpoint, which is called by the monitoring application, is authorized for everyone
+* The GraphQL endpoints are only allowed for authenticated users
+* CSRF is disabled as POST requests are made along the GraphQL endpoints by authenticated  users only
+
+## Unit tests
+To guarantee the quality of the GraphQL module, some unit tests have been setup. They are based on the test support [natively offered by the Spring Framework](https://docs.spring.io/spring-boot/docs/2.1.5.RELEASE/reference/htmlsingle/#boot-features-testing) which itself makes use of (among other libraries and utilities) :
+* The [JUnit5](https://junit.org/junit5/) framework
+* The [Mockito](https://mockito.github.io/) library
+* The [Hamcrest](http://hamcrest.org/) assertion library
 
 The tests are currently mainly focused on the resolvers, as they contain most of the business logic implemented in the module and thus is more inclined to be subject to regressions.
 
