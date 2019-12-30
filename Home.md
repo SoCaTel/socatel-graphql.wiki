@@ -8,8 +8,8 @@ A Knowledge Base has been constructed with mechanisms to extract data from onlin
 The Data Acquisition Layer consists of multiple handlers that consume data from the following online data sources: 
 
 1.	Social Media 
-    a.	Twitter
-    b.	Facebook
+a.	Twitter
+b.	Facebook
 2.	Open Data 
     a.	Statistical and Research Data 
     b.	Governmental Data 
@@ -30,14 +30,15 @@ We have chosen the second way, because it allows to define the GraphQL schema in
 
 A basic schema using the SDL:
 
-`type Post {`
-    `identifier: ID!`
-    `description: String!`
-    `language: String!`
-    `numLikes: Int!`
-    `numReplies: Int!`
-`}`
-
+```
+type Post {
+    identifier: ID!
+    description: String!
+    language: String!
+    numLikes: Int!
+    numReplies: Int!
+}
+```
 
 GraphQL provides a small set of predefined scalar types: Boolean, ID, Int, Float, and String. But we can define our own custom scalar types as well.
 
